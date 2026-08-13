@@ -1,0 +1,33 @@
+# XcodeGen spec — run `xcodegen generate` in this directory to produce
+# MTATransit.xcodeproj. The .xcodeproj is gitignored and regenerated from
+# this file, so there's nothing to merge-conflict over.
+#
+# Install xcodegen if needed: brew install xcodegen
+
+name: MTATransit
+options:
+  bundleIdPrefix: com.seanbrasse.mtatransit
+  deploymentTarget:
+    iOS: "17.0"
+
+packages:
+  TransitCore:
+    path: ..
+
+targets:
+  MTATransit:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+    dependencies:
+      - package: TransitCore
+    info:
+      path: Generated/Info.plist
+      properties:
+        CFBundleDisplayName: MTA Transit
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.seanbrasse.mtatransit
+        TARGETED_DEVICE_FAMILY: "1,2"

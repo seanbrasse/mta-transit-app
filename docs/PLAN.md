@@ -372,6 +372,8 @@ M0–M2 is the "never text 511123 again" moment.
    subway station + line + direction for work.
 3. Run the M0 spike (two curl commands + one playground) to confirm the feeds
    behave as documented.
-4. Create the Xcode project in `ios/` (SwiftUI app + widget extension
-   targets) on a Mac — the `TransitCore` engine in this repo is already
-   building and tested.
+4. `ios/` has a draft app scaffold (XcodeGen spec + a first arrivals screen)
+   — unbuilt, since it was written without Xcode. On a Mac: `cd ios &&
+   xcodegen generate && open MTATransit.xcodeproj`, or ask Claude Code
+   Desktop to build and run it in the iOS Simulator (see ios/README.md).
+   Widget and Live Activity targets come later.

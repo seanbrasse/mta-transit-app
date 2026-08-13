@@ -5,3 +5,7 @@
 DerivedData/
 Secrets.xcconfig
 .DS_Store
+
+# XcodeGen-managed iOS project (regenerate with `xcodegen generate` in ios/)
+ios/*.xcodeproj/
+ios/Generated/

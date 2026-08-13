@@ -27,7 +27,11 @@ and weather. The full plan is in [docs/PLAN.md](docs/PLAN.md).
   2-hour transfers, OMNY rolling 7-day cap ($35/$67), ride log with
   daily/weekly/monthly and per-route cost reports
 - ⬜ Static GTFS preprocessing → bundled SQLite (stops, routes, schedules)
-- ⬜ SwiftUI app shell in `ios/` (Mac/Xcode)
+- 🚧 SwiftUI app shell in `ios/` — first screen scaffolded (enter a Bus Time
+  key + stop code, see real arrivals with catchability labels), but
+  **unbuilt**: written from a sandbox with no Xcode, so it needs a Mac to
+  `xcodegen generate` and fix whatever doesn't compile on the first try.
+  See [ios/README.md](ios/README.md).
 
 ## Development
 
