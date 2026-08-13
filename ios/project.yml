@@ -22,6 +22,11 @@ targets:
       - path: App
     dependencies:
       - package: TransitCore
+    # Generate a shared scheme: without one, headless `xcodebuild -scheme
+    # MTATransit` fails on a fresh checkout (Xcode only auto-creates schemes
+    # when the project is opened in the GUI).
+    scheme:
+      testTargets: []
     info:
       path: Generated/Info.plist
       properties:
