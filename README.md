@@ -16,11 +16,16 @@ and weather. The full plan is in [docs/PLAN.md](docs/PLAN.md).
 
 - ✅ Bus Time SIRI StopMonitoring client + defensive JSON decoding
   (same 6-digit stop codes as the SMS service)
+- ✅ GTFS-Realtime client for all keyless feeds — the eight subway line
+  groups, LIRR, Metro-North, and the service-alert feeds — via a minimal
+  built-in protobuf reader (no protoc needed), with route→feed mapping
 - ✅ Catchability engine: walk ETA vs. predictions → make it / tight / missed
 - ✅ Arrive-by planner: "be there at 6:00" → best trip, leave-by time, honest
   early/late verdict
 - ✅ Weather advisor: umbrella nudge + heat/cold shortest-safe-wait timing
-- ⬜ Subway GTFS-Realtime client (protobuf + NYCT extensions)
+- ✅ Fare engine: per-route pricing (Jan 2026 fares, configurable), free
+  2-hour transfers, OMNY rolling 7-day cap ($35/$67), ride log with
+  daily/weekly/monthly and per-route cost reports
 - ⬜ Static GTFS preprocessing → bundled SQLite (stops, routes, schedules)
 - ⬜ SwiftUI app shell in `ios/` (Mac/Xcode)
 

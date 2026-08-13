@@ -4,6 +4,8 @@ import Foundation
 public enum TransitMode: String, Codable, Sendable {
     case bus
     case subway
+    /// LIRR / Metro-North.
+    case rail
 }
 
 /// A predicted (or scheduled) vehicle arrival at a specific stop.

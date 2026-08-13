@@ -145,10 +145,32 @@ The whole point, shippable in a weekend or two:
 
 ### Phase 2 — Any route, on demand
 
-- Search any bus route or subway line, browse its stops, see arrivals at any
-  stop, save to favorites.
+- Search any bus route, subway line, **or LIRR/Metro-North branch**; browse
+  stops, see arrivals at any stop, save to favorites. Realtime coverage:
+  SIRI for buses, the eight subway line-group GTFS-RT feeds, `lirr/gtfs-lirr`
+  and `mnr/gtfs-mnr` for the railroads (all keyless).
 - Map view of the route shape (GTFS `shapes.txt`) with live vehicle positions
   (VehicleMonitoring / vehiclePositions).
+
+### Phase 2.5 — Fares & spend tracking
+
+Every route shows its price, and a local ride log answers "what is transit
+costing me?":
+
+- **Per-route pricing** (Jan 2026 fares, all configurable): subway/local bus
+  $3.00 flat; express bus $7.25; LIRR/MNR are zone- and peak-dependent, so
+  the user prices each saved rail route once (e.g. "Babylon→Penn peak
+  $11.50") and the app remembers.
+- **Ride log**: one tap "I rode this" (or auto-suggested from a trip card);
+  rides store date, route, and fare class on-device like everything else.
+- **Real charging rules, not naive sums**: free bus↔subway transfers within
+  2 hours (one per paid fare), and the OMNY rolling 7-day cap — $35 for
+  subway/local bus, $67 once express buses are involved; commuter rail sits
+  outside the cap. Each logged ride shows what it actually cost: full fare,
+  free transfer, or capped at $0.
+- **Totals**: daily, weekly, and monthly spend, plus a per-route breakdown —
+  so "given I rode these this month" produces the real OMNY-aware number,
+  including the "you've hit the cap, the rest of the week is free" moment.
 
 ### Phase 3 — "When should I leave?" and arrive-by planning
 
